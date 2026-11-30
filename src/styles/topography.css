@@ -1,0 +1,52 @@
+:root {
+  /*
+   * Font families
+   * Fallbacks ensure text is always readable.
+   */
+  --font-heading: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/*
+ * Base body styles
+ * Sets the default font, size, line-height, and colors.
+ */
+body {
+  font-family: var(--font-body);
+  font-size: 1rem; /* 16px default, scales with user preferences */
+  line-height: 1.5; /* Comfortable reading */
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+}
+
+/*
+ * Heading styles
+ * DM Serif Display is designed for regular weight (400).
+ * Tighter line-height for headings looks better.
+ */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+}
+
+/*
+ * Heading sizes
+ * Scale down for mobile-first, can increase for larger screens later.
+ */
+h1 {
+  font-size: 1.75rem;
+} /* 28px */
+h2 {
+  font-size: 1.5rem;
+} /* 24px */
+h3 {
+  font-size: 1.25rem;
+} /* 20px */
+    

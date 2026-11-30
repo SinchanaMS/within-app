@@ -1,0 +1,43 @@
+:root {
+  /*
+   * Colors from DESIGN.md
+   * These create the warm, light, editorial aesthetic.
+   */
+  --color-background: #faf8f4; /* Warm ivory page background */
+  --color-surface-primary: #fffefc; /* Cards and elevated content */
+  --color-surface-secondary: #f3efe9; /* Subtle inset areas, hover states */
+  --color-text-primary: #51414a; /* Headings and body text */
+  --color-text-secondary: #827780; /* Supporting copy and labels */
+  --color-accent-mauve: #c9b2c2; /* Secondary accents, charts */
+  --color-accent-blush: #e8d1cf; /* Gentle highlights, period visuals */
+  --color-accent-sage-soft: #dce4d8; /* Calm supporting surfaces */
+  --color-accent-sage: #82957e; /* Positive accents (not medical) */
+  --color-border: #eae3dd; /* Quiet separators */
+
+  /*
+   * Spacing scale (4px base)
+   * Consistent spacing creates visual rhythm.
+   * Using rem so it scales with user font preferences.
+   */
+  --space-xs: 0.25rem; /* 4px - tight gaps */
+  --space-sm: 0.5rem; /* 8px - small gaps */
+  --space-md: 1rem; /* 16px - default spacing */
+  --space-lg: 1.5rem; /* 24px - section spacing */
+  --space-xl: 2rem; /* 32px - large sections */
+  --space-2xl: 3rem; /* 48px - page-level spacing */
+
+  /*
+   * Border radii
+   * Soft, rounded corners per DESIGN.md (12-18px range).
+   */
+  --radius-sm: 0.5rem; /* 8px - small elements like pills */
+  --radius-md: 0.75rem; /* 12px - buttons, inputs */
+  --radius-lg: 1.125rem; /* 18px - cards, panels */
+
+  /*
+   * Shadows
+   * Subtle shadows per DESIGN.md - avoid heavy drop shadows.
+   */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+}

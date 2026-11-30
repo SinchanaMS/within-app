@@ -1,0 +1,77 @@
+/*
+ * Minimal CSS Reset
+ * Based on Josh Comeau's Modern CSS Reset.
+ * Only resets what causes real problems.
+ */
+
+/*
+ * Use border-box everywhere.
+ * Makes width/height include padding and border.
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*
+ * Remove default margins.
+ * We'll add spacing deliberately using our tokens.
+ */
+* {
+  margin: 0;
+}
+
+/*
+ * Prevent font-size inflation on mobile.
+ * Some mobile browsers increase font size in landscape.
+ */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+/*
+ * Full-height body, smooth font rendering.
+ */
+body {
+  min-height: 100vh;
+  -webkit-font-smoothing: antialised;
+}
+
+/*
+ * Media elements behave sensibly.
+ * Block display prevents weird inline spacing.
+ * max-width prevents overflow.
+ */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/*
+ * Form elements inherit font.
+ * By default, buttons and inputs use browser fonts.
+ */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/*
+ * Prevent long words from overflowing.
+ */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
