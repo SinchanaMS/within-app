@@ -14,6 +14,14 @@
   --color-accent-sage: #82957e; /* Positive accents (not medical) */
   --color-border: #eae3dd; /* Quiet separators */
 
+  /* Feedback colors */
+  --color-success-bg: #e8f5e9;
+  --color-success-text: #2e7d32;
+  --color-warning-bg: #fff8e1;
+  --color-warning-text: #f57c00;
+  --color-error-bg: #fcecea;
+  --color-error-text: #9e2a2a;
+
   /*
    * Spacing scale (4px base)
    * Consistent spacing creates visual rhythm.

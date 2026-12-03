@@ -1,0 +1,21 @@
+.container {
+  min-height: 100vh;
+  padding: var(--space-lg);
+  background: var(--color-background);
+  display: flex;
+  flex-direction: column;
+}
+
+.progress {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.error {
+  background: var(--color-error-bg);
+  color: var(--color-error-text);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-md);
+}

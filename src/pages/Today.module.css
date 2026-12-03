@@ -1,0 +1,25 @@
+.page {
+  padding: var(--space-lg);
+}
+
+.confidence {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.hint {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+.logPeriodLink {
+  display: inline-block;
+  margin-top: var(--space-lg);
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--color-text-primary);
+  color: var(--color-surface-primary);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+}
