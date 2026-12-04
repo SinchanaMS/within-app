@@ -97,3 +97,15 @@ export const addDays = (dateStr: string, days: number) => {
         String(result.getDate()).padStart(2, '0')
     ].join('-')
 }
+
+/**
+ * Formats a YYYY-MM-DD string for display: "Dec 4, 2026"
+ */
+export const formatDisplayDate = (dateStr: string): string => {
+    const date = new Date(dateStr + 'T00:00:00')
+    return date.toLocaleDateString(undefined, {
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric',
+    })
+}

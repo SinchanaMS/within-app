@@ -1,0 +1,28 @@
+.page {
+  padding: var(--space-lg);
+  min-height: 100vh;
+}
+
+.header {
+  margin-bottom: var(--space-xl);
+}
+
+.backLink {
+  display: inline-block;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  margin-bottom: var(--space-sm);
+}
+
+.backLink:hover {
+  color: var(--color-text-primary);
+}
+
+.header h1 {
+  margin: 0 0 var(--space-xs) 0;
+}
+
+.subtitle {
+  color: var(--color-text-secondary);
+  margin: 0;
+}

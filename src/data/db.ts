@@ -1,3 +1,4 @@
+import { CheckInRecord } from "@/domain/checkin/types";
 import { CycleSettingsRecord, PeriodRecord } from "@/domain/cycle/types";
 import Dexie, { type Table } from "dexie";
 
@@ -7,10 +8,12 @@ import Dexie, { type Table } from "dexie";
  * Tables:
  * - periods: Menstrual period records, indexed by startDate
  * - cycleSettings: Singleton settings record (always id=1)
+ * - checkIns: Daily check-ins, unique date index
  */
 class WithinDatabase extends Dexie {
     periods!: Table<PeriodRecord>
     cycleSettings!: Table<CycleSettingsRecord>
+    checkIns!: Table<CheckInRecord>
 
     constructor() {
         super('within')
@@ -22,6 +25,12 @@ class WithinDatabase extends Dexie {
 
             // id = manual primary key (singleton, always id=1)
             cycleSettings: 'id'
+        })
+
+        this.version(2).stores({
+            periods: '++id, startDate',
+            cycleSettings: 'id',
+            checkIns: '++id, &date',  // &date = unique index
         })
     }
 }
