@@ -1,0 +1,63 @@
+.card {
+  background: var(--color-surface-primary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.category {
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-accent-sage);
+}
+
+.dismissButton {
+  background: none;
+  border: none;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.dismissButton:hover {
+  color: var(--color-text-primary);
+}
+
+.title {
+  margin-bottom: var(--space-xs);
+}
+
+.suggestion {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-sm);
+}
+
+.whyButton {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.875rem;
+  color: var(--color-accent-mauve);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.explanation {
+  margin-top: var(--space-sm);
+  padding: var(--space-sm);
+  background: var(--color-surface-secondary);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}

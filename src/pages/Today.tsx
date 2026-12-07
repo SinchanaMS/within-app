@@ -5,6 +5,10 @@ import { Link, Navigate } from "react-router-dom"
 import styles from "./Today.module.css"
 import { useCheckIn } from "@/features/checkin/hooks/useCheckIn"
 import { getSymptomById } from "@/domain/symptoms/catalog"
+import {
+  useRecommendations,
+  RecommendationList,
+} from "@/features/recommendations"
 
 const Today = () => {
   const { isLoading: checkingOnboarding, needsOnboarding } =
@@ -17,9 +21,19 @@ const Today = () => {
     isLoading: loadingCycle,
   } = useCyclePosition(today)
   const { todayCheckIn, isLoading: loadingCheckIn } = useCheckIn()
+  const {
+    recommendations,
+    isLoading: loadingRecommendations,
+    dismiss,
+  } = useRecommendations()
 
   // Wait for all data to load
-  if (checkingOnboarding || loadingCycle || loadingCheckIn) {
+  if (
+    checkingOnboarding ||
+    loadingCycle ||
+    loadingCheckIn ||
+    loadingRecommendations
+  ) {
     return null
   }
 
@@ -94,6 +108,16 @@ const Today = () => {
             </Link>
           </div>
         )}
+      </section>
+
+      {/* Recommendations section */}
+      <section className={styles.section}>
+        <h2>For You Today</h2>
+        <RecommendationList
+          recommendations={recommendations}
+          isLoading={false}
+          onDismiss={dismiss}
+        />
       </section>
 
       <section className={styles.actions}>
