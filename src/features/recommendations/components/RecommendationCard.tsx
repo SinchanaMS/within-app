@@ -1,5 +1,5 @@
 import { MatchedRecommendation } from "@/domain/recommendations/types"
-import React, { useState } from "react"
+import { useState } from "react"
 import styles from "./RecommendationCard.module.css"
 
 interface RecommendationCardProps {

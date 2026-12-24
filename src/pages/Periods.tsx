@@ -1,6 +1,6 @@
 import { Period, PeriodRecord } from "@/domain/cycle/types"
 import { usePeriods } from "@/features/periods/hooks/usePeriods"
-import React, { useState } from "react"
+import { useState } from "react"
 import styles from "./Periods.module.css"
 import { Link } from "react-router-dom"
 import { PeriodForm } from "@/features/periods/components/PeriodForm"
